@@ -443,6 +443,7 @@ NOTE: For Titanium, your basic alert allowance for servers and Mule apps can als
 
 * <<telemetry-exporter-limits,What are the Telemetry Exporter connection limits?>>
 * <<telemetry-exporter-known-issues,What are the known issues for Telemetry Exporter?>>
+* <<export-telemetry-omni,How can I export telemetry data?>>
 
 [[telemetry-exporter-limits]]
 === What are the Telemetry Exporter connection limits?
@@ -458,14 +459,22 @@ include::partial$telemetry-exporter-notes.adoc[tag=knownIssuesAL]
 
 For full Telemetry Exporter setup and configuration, see xref:telemetry-exporter.adoc[Exporting Telemetry Data to Third-Party Monitoring Systems].
 
+[[export-telemetry-omni]]
+=== How can I export telemetry data?
+
+In addition to using xref:telemetry-exporter.adoc[Telemetry Exporter] from Anypoint Monitoring, you can also export logs and distributed traces directly to external observability platforms from managed Omni gateways, without routing telemetry through the Anypoint Platform control plane. 
+
+For more information, see xref:gateway::managed-tracing-config.adoc#runtime-manager-config[Configure and Export Distributed Tracing in Runtime Manager].
+
 
 [[traces]]
 == Traces
 
 Traces in Anypoint Monitoring (open beta, Titanium only) let you track requests as they travel through service pipelines using OpenTelemetry span data.
-For full documentation, see xref:traces.adoc[Examining Traces].
+For full documentation, see xref:traces.adoc[Examining Traces]. For other options, see <<export-telemetry-omni>>.
 
 * <<traces-sampling-rate,What is the sampling rate for trace data in Anypoint Monitoring?>>
+* <<export-traces-omni,Can I export trace data with Omni Gateway?>>
 
 [[traces-sampling-rate]]
 === What is the sampling rate for trace data in Anypoint Monitoring?
@@ -479,7 +488,6 @@ A 10% sampling rate for Mule apps and APIs means that only one in ten requests i
 This applies to Mule runtime 4.6 or later deployed to CloudHub 2.0 or Runtime Fabric (limited availability).
 
 For more information about traces and supported entity types, see xref:traces.adoc[Examining Traces].
-
 
 [[performance]]
 == Performance
