@@ -443,6 +443,7 @@ NOTE: For Titanium, your basic alert allowance for servers and Mule apps can als
 
 * <<telemetry-exporter-limits,What are the Telemetry Exporter connection limits?>>
 * <<telemetry-exporter-known-issues,What are the known issues for Telemetry Exporter?>>
+* <<export-telemetry-omni,Can I export telemetry data with Omni Gateway>>
 
 [[telemetry-exporter-limits]]
 === What are the Telemetry Exporter connection limits?
@@ -458,6 +459,13 @@ include::partial$telemetry-exporter-notes.adoc[tag=knownIssuesAL]
 
 For full Telemetry Exporter setup and configuration, see xref:telemetry-exporter.adoc[Exporting Telemetry Data to Third-Party Monitoring Systems].
 
+[[export-telemetry-omni]]
+=== Can I export telemetry data with Omni Gateway?
+
+Yes, managed Omni gateways can export logs and distributed traces directly to external observability platforms, without routing telemetry through the Anypoint Platform control plane. 
+
+You can also use Anypoint Monitoring Telemetry Exporter to forward telemetry data to third-party systems.
+
 
 [[traces]]
 == Traces
@@ -466,6 +474,7 @@ Traces in Anypoint Monitoring (open beta, Titanium only) let you track requests 
 For full documentation, see xref:traces.adoc[Examining Traces].
 
 * <<traces-sampling-rate,What is the sampling rate for trace data in Anypoint Monitoring?>>
+* <<export-traces-omni,Can I export trace data with Omni Gateway?>>
 
 [[traces-sampling-rate]]
 === What is the sampling rate for trace data in Anypoint Monitoring?
@@ -480,6 +489,10 @@ This applies to Mule runtime 4.6 or later deployed to CloudHub 2.0 or Runtime Fa
 
 For more information about traces and supported entity types, see xref:traces.adoc[Examining Traces].
 
+[[export-traces-omni]]
+=== Can I export trace data with Omni Gateway?
+
+Yes, managed Omni gateways can export logs and distributed traces directly to external observability platforms, without routing the data through the Anypoint Platform control plane. 
 
 [[performance]]
 == Performance
