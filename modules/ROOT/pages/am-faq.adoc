@@ -462,7 +462,7 @@ For full Telemetry Exporter setup and configuration, see xref:telemetry-exporter
 [[export-telemetry-omni]]
 === How can I export telemetry data?
 
-In addition to using xref:telemetry-exporter.adoc[Telemetry Exporter] from Anypoint Monitoring, you can also exports logs and distributed traces directly to external observability platforms from managed Omni gateways, without routing telemetry through the Anypoint Platform control plane. 
+In addition to using xref:telemetry-exporter.adoc[Telemetry Exporter] from Anypoint Monitoring, you can also export logs and distributed traces directly to external observability platforms from managed Omni gateways, without routing telemetry through the Anypoint Platform control plane. 
 
 For more information, see xref:gateway::managed-tracing-config.adoc#runtime-manager-config[Configure and Export Distributed Tracing in Runtime Manager].
 
