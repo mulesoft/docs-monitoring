@@ -471,7 +471,7 @@ For more information, see xref:gateway::managed-tracing-config.adoc#runtime-mana
 == Traces
 
 Traces in Anypoint Monitoring (open beta, Titanium only) let you track requests as they travel through service pipelines using OpenTelemetry span data.
-For full documentation, see xref:traces.adoc[Examining Traces].
+For full documentation, see xref:traces.adoc[Examining Traces]. For other options, see <<export-telemetry-omni>>.
 
 * <<traces-sampling-rate,What is the sampling rate for trace data in Anypoint Monitoring?>>
 * <<export-traces-omni,Can I export trace data with Omni Gateway?>>
