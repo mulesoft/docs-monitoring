@@ -443,7 +443,7 @@ NOTE: For Titanium, your basic alert allowance for servers and Mule apps can als
 
 * <<telemetry-exporter-limits,What are the Telemetry Exporter connection limits?>>
 * <<telemetry-exporter-known-issues,What are the known issues for Telemetry Exporter?>>
-* <<export-telemetry-omni,Can I export telemetry data with Omni Gateway>>
+* <<export-telemetry-omni,How can I export telemetry data?>>
 
 [[telemetry-exporter-limits]]
 === What are the Telemetry Exporter connection limits?
@@ -460,11 +460,11 @@ include::partial$telemetry-exporter-notes.adoc[tag=knownIssuesAL]
 For full Telemetry Exporter setup and configuration, see xref:telemetry-exporter.adoc[Exporting Telemetry Data to Third-Party Monitoring Systems].
 
 [[export-telemetry-omni]]
-=== Can I export telemetry data with Omni Gateway?
+=== How can I export telemetry data?
 
-Yes, managed Omni gateways can export logs and distributed traces directly to external observability platforms, without routing telemetry through the Anypoint Platform control plane. 
+In addition to using xref:telemetry-exporter.adoc[Telemetry Exporter] from Anypoint Monitoring, you can also exports logs and distributed traces directly to external observability platforms from managed Omni gateways, without routing telemetry through the Anypoint Platform control plane. 
 
-You can also use Anypoint Monitoring Telemetry Exporter to forward telemetry data to third-party systems.
+For more information, see xref:gateway::managed-tracing-config.adoc#runtime-manager-config[Configure and Export Distributed Tracing in Runtime Manager].
 
 
 [[traces]]
@@ -488,11 +488,6 @@ A 10% sampling rate for Mule apps and APIs means that only one in ten requests i
 This applies to Mule runtime 4.6 or later deployed to CloudHub 2.0 or Runtime Fabric (limited availability).
 
 For more information about traces and supported entity types, see xref:traces.adoc[Examining Traces].
-
-[[export-traces-omni]]
-=== Can I export trace data with Omni Gateway?
-
-Yes, managed Omni gateways can export logs and distributed traces directly to external observability platforms, without routing the data through the Anypoint Platform control plane. 
 
 [[performance]]
 == Performance
