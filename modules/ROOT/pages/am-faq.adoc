@@ -118,7 +118,7 @@ Deletion is performed by dropping whole indices under the root organization.
 Under the current multitenant Log Search architecture on Hyperforce, a single searchable-log index can span several days, weeks, or months.
 The exact coverage depends on your stock-keeping unit (SKU), index size, and storage usage.
 
-Before executing the deletion, MuleSoft runs a dry-run of the operation and shares what drops, so you can confirm before proceeding.
+Before executing the deletion, MuleSoft performs a dry run of the operation and shares what drops, so you can confirm before proceeding.
 
 WARNING: Deleted logs cannot be recovered or re-imported. Review the dry-run results carefully before confirming.
 
