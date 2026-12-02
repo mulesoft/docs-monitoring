@@ -101,7 +101,7 @@ To log data that exceeds this limit, split it into chunks that are each smaller 
 [[delete-logs]]
 ==== Can I delete logs for specific applications and dates?
 
-No. You can't delete logs directly.
+No. You can't delete logs directly, and deletion by date isn't possible.
 If sensitive data is exposed in logs, raise a support case with MuleSoft.
 MuleSoft accepts log deletion requests only when sensitive data is exposed.
 
@@ -110,16 +110,15 @@ MuleSoft accepts log deletion requests only when sensitive data is exposed.
 
 The answer differs for raw logs and searchable logs.
 
-*Raw logs* can be scoped by business group, environment, application, and date range (GMT).
+*Raw logs* can be scoped by business group, environment, and application.
 MuleSoft can delete a targeted subset of raw logs without affecting other data.
 
-*Searchable logs* cannot be scoped by business group, environment, or application.
+*Searchable logs* cannot be scoped by business group, environment, application, or date.
 Deletion is performed by dropping whole indices under the root organization.
 Under the current multitenant Log Search architecture on Hyperforce, a single searchable-log index can span several days, weeks, or months.
 The exact coverage depends on your stock-keeping unit (SKU), index size, and storage usage.
-As a result, the actual date range deleted will be equal to or larger than the range you request — in some cases by a significant margin.
 
-Before executing the deletion, MuleSoft runs a dry-run of the operation and shares the cumulative date range that will be dropped, along with the list of affected indices, so you can confirm before proceeding.
+Before executing the deletion, MuleSoft runs a dry-run of the operation and shares what will drop, so you can confirm before proceeding.
 
 WARNING: Deleted logs cannot be recovered or re-imported. Review the dry-run results carefully before confirming.
 
