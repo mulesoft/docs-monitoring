@@ -53,7 +53,7 @@ Total searchable storage across your organization is capped at 6 TB regardless o
 +
 To retrieve logs beyond the searchable storage, use the link:https://anypoint.mulesoft.com/exchange/portals/anypoint-platform/f1e97bc6-315a-4490-82a7-23abe036327a.anypoint-platform/anypoint-monitoring-archive-api/minor/1.0/pages/Metric%20Data/[Anypoint Monitoring Archive API]. For more detail, see xref:raw-data.adoc[Raw Data in Anypoint Monitoring].
 
-Storage per unit purchased varies by subscription tier:
+Storage per unit purchased varies by subscription tier, but the raw log storage limit is always 10 times the searchable log storage:
 
 [%header,cols="2,1,1,1"]
 |===
