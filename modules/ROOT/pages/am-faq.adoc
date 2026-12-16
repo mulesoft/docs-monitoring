@@ -111,7 +111,9 @@ MuleSoft accepts log deletion requests only when sensitive data is exposed.
 The answer differs for raw logs and searchable logs.
 
 *Raw logs* can be scoped by business group, environment, application, and date.
-MuleSoft can delete a targeted subset of raw logs without affecting other data. For deletion by date, the smallest unit is one day. The "day" folder is the file’s write time, so logs from late in a day can land in the next day’s folder.
+MuleSoft can delete a targeted subset of raw logs without affecting other data. 
++
+For deletion by date, the smallest unit is one day. The "day" folder is based on the file’s write time, so logs from late in a day can land in the next day’s folder.
 
 *Searchable logs* cannot be scoped by business group, environment, application, or date.
 Deletion is performed by dropping whole indices under the root organization.
